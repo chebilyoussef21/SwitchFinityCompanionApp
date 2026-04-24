@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "SwitchFinity",
+    "slug": "switchfinity-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "switchfinity",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.switchfinity.app"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow SwitchFinity to access your camera to scan QR codes."
+        }
+      ]
+    ]
+  }
+}
